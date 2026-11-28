@@ -44,3 +44,165 @@ footer {
     color: #b99b45;
     border-top: 1px solid #b99b45;
 }
+.description {
+    text-align: center;
+    color: #c7bdce;
+    margin: 20px;
+}
+.parts-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding: 30px;
+    }
+
+.part-card {
+    background-color: #251a32;
+    padding: 15px;
+    border: 1px solid #49345e;
+    border-radius: 10px;
+}
+
+.part-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.part-card h3 {
+    color: #d6b85a;
+    margin: 15px 0;
+}
+
+.part-card p {
+    color: #c7bdce;
+    margin-bottom: 15px;
+}
+
+.part-card span {
+    color: #b99bde;
+    font-size: 13px;
+}
+
+.joseph-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.joseph-images img {
+    width: 45%;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.character-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+.characters-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.character-card {
+    background-color: #251a32;
+    border: 1px solid #49345e;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.character-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.character-info h3 {
+    color: #d6b85a;
+    margin: 15px 0 8px;
+}
+
+.character-info span {
+    color: #b99bde;
+    font-size: 13px;
+}
+
+.character-info p {
+    color: #c7bdce;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+.joseph-images {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.joseph-photo {
+    text-align: center;
+    width: 30%;
+}
+
+.joseph-photo img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.joseph-photo h3 {
+    color: white;
+    margin-top: 8px;
+    text-align: center;
+}
+.quiz-container {
+    font-family: Georgia, serif;
+}
+.quiz-container {
+    background-color: #493157;
+    padding: 30px;
+    text-align: center;
+    width: 60%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.quiz-container button {
+    background-color: #a3940b;
+    color: white;
+    padding: 15px 22px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Georgia, serif;
+}
+  
+.quiz-container h3 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.quiz-container p {
+    color: white;
+    font-size: 18px;
+}
+#proxima {
+    background-color: #e059ca;
+    font-weight: bold;
+    font-family: Georgia, serif;
+}
+#pontuacaoFinal {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 25px;
+    font-family: Georgia, serif;
+}
